@@ -1,0 +1,17 @@
+{
+  "client_id": "https://アカウント名.github.io/mcp-client/client.json",
+  "client_name": "Local MCP Client (personal use)",
+  "redirect_uris": [
+    "http://127.0.0.1:33418/cimd/callback",
+    "http://127.0.0.1/cimd/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "application_type": "native"
+}
